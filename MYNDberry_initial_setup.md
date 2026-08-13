@@ -119,7 +119,7 @@ Follow the [HowTo Install MYNDberry](https://github.com/teufelaudio/mynd-hardwar
 
 ---
 
-## 4. Power Cycle the MYND Speaker
+## 5. Power Cycle the MYND Speaker
 
 - Power on the MYND speaker, wait **45-60 seconds** (patience is a virtue;) for the BT source led pattern to stop flashing, meaning moOde has completed its boot up process.
 
@@ -182,15 +182,10 @@ Use the MYND hardware buttons to control playback, volume, WiFi internet radio a
 
 Your MYND is now fully open...source =D. If something does not work as expected, see **Troubleshooting** section below. For configuration details and developer-oriented options, see **Advanced**.
 
-## 5. Revert your MYND Back to Production
-
-- Obtain the **production** MYND firmware binary `mynd-update-firmware-mcu.bin`, included alongside the MYNDberry release artifacts, from the *teufelaudio* GitHub *Releases* section
-  - [Download production MYND MCU firmware](https://github.com/teufelaudio/mynd-firmware/releases/latest/download/mynd-update-firmware-mcu.bin)
-
-- Update the MYND unit using this **production** firmware and following the drag-and-drop update procedure documented in the HowTo:
-  - [Perform a Drag & Drop USB Firmware Update](https://github.com/teufelaudio/mynd-firmware/wiki/perform_drag&drop_update)
+## 6. Revert your MYND Back to Production
 
 - Perform [step 4](#step4) in reverse and carefully re-integrate the Bluetooth module hardware back into the MYND PCB.
+- Then, [click here](https://www.teufelaudio.com/mynd-software-updates.html) or go to the [Software-Updates section](https://www.teufelaudio.com/software-updates.html) under Teufel Software and Apps to locate and follow instructions to update both the MCU and Bluetooth firmwares to their latest production versions.
 
 ---
 
